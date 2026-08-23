@@ -1,202 +1,207 @@
+# END USER LICENSE AGREEMENT (EULA)
 
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+**Bookmark View SE**
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+**Last Updated: September 02, 2026**
 
-   1. Definitions.
+---
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+PLEASE READ THIS END USER LICENSE AGREEMENT ("AGREEMENT") CAREFULLY BEFORE USING BOOKMARK VIEW SE. BY INSTALLING, COPYING, OR OTHERWISE USING THE SOFTWARE, YOU ("USER" OR "YOU") AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THESE TERMS, DO NOT INSTALL OR USE THE SOFTWARE.
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+---
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+## 1. PARTIES
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+This Agreement is entered into between:
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+**Licensor:**
+Dennis Michael Heine
+Amselweg 4
+70794 Filderstadt
+Germany
+Email: info@bitgrund.de
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+(hereinafter referred to as "the Licensor", "we", "us", or "our")
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+**Licensee:**
+The individual or legal entity installing or using the Software (hereinafter referred to as "User", "you", or "your").
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+---
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
+## 2. DEFINITIONS
 
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
+- **"Software"** means the Bookmark View SE application, including all associated files, libraries, documentation, updates, patches, and any related materials provided by the Licensor.
+- **"License Key"** means a unique digital code issued by the Licensor to a single email address, which activates the Software.
+- **"Device"** means a single personal computer, workstation, or other electronic device on which the Software is installed.
+- **"Evaluation Period"** means the seven (7) day period beginning when the Software is first run on a Device.
+- **"Activation"** means the process by which a Device is registered against a License Key, either over the internet or by the offline procedure described in Section 3.6.
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+---
 
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
+## 3. GRANT OF LICENSE
 
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
+3.1. **Evaluation.** The Licensor grants you a free, limited, non-exclusive, non-transferable, revocable license to install and use the Software for the Evaluation Period, for the sole purpose of evaluating whether it meets your needs. The Evaluation Period begins automatically on first use and requires no registration, no account and no network connection. **When the Evaluation Period ends, the Software will not start without a valid License Key.**
 
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
+3.2. **Full License.** Upon purchase and valid Activation with a License Key, the Licensor grants you a perpetual, limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the Software for the version line for which the key was issued. This applies equally to personal and commercial use; there is no separate commercial tariff and no separate per-seat charge.
 
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
+3.3. **License Fee.** The fee for a License is **EUR 34.97**, payable once. Under section 19(1) of the German Value Added Tax Act (Kleinunternehmerregelung) no value added tax is charged, and none is shown. The Licensor reserves the right to adjust the fee for future purchases at any time; an adjustment never affects a License already purchased.
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+3.4. **Device Limit.** A License Key entitles you to use the Software on up to three (3) Devices owned or controlled by you at any one time. You may release a Device and register another in its place at any time using the Software's own deactivation function.
 
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+3.5. **Single User, Bound to an Address.** Each License Key is issued to a single natural person and to the email address given at purchase. Activation requires both the key and that address, so a key alone is of no use to anyone else. You may not share, publish, resell or transfer your License Key.
 
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
+3.6. **Activation and Availability.** Activation ordinarily contacts the Licensor's activation service. The Software then runs offline; it re-checks the License in the background and continues to run for a substantial grace period if the service cannot be reached, so that a fault or outage on the Licensor's side does not interrupt your use. For Devices with no internet access at all, the Software provides an offline activation procedure, and the Licensor will supply an offline activation response on request.
 
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
+3.7. **Reservation of Rights.** All rights not expressly granted herein are reserved by the Licensor. This Agreement does not grant you any ownership interest in or to the Software.
 
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+---
 
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
+## 4. FEES AND PAYMENT
 
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
+4.1. **Payment.** License fees are payable in advance via the payment methods offered by the Licensor. All fees are exclusive of any applicable taxes, duties or levies, which shall be your responsibility.
 
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
+4.2. **Delivery.** The License Key is issued manually and sent to the email address given at purchase, ordinarily within 24 hours of payment being received. Please make sure that address is correct and able to receive mail from the Licensor: the same address is required to activate the Software.
 
-   END OF TERMS AND CONDITIONS
+4.3. **Refunds.** Except as required by mandatory law, including the right of withdrawal in Section 12, fees are non-refundable.
 
-   APPENDIX: How to apply the Apache License to your work.
+4.4. **Invoicing.** Upon request, the Licensor will provide an invoice compliant with applicable tax regulations. In line with Section 3.3, an invoice shows no value added tax and carries the small-business notice instead.
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "{}"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+---
 
-   Copyright {yyyy} {name of copyright owner}
+## 5. RESTRICTIONS
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+You may NOT:
 
-       http://www.apache.org/licenses/LICENSE-2.0
+(a) copy, reproduce, or distribute the Software except as expressly permitted by this Agreement;
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+(b) modify, adapt, translate, or create derivative works of the Software;
+
+(c) reverse engineer, decompile, or disassemble the Software, except to the extent such activity is expressly permitted by applicable mandatory law notwithstanding this limitation;
+
+(d) remove, alter, or obscure any proprietary notices, labels, or marks on or in the Software;
+
+(e) rent, lease, lend, sell, sublicense, assign, or otherwise transfer rights to the Software or the License Key;
+
+(f) circumvent, disable, or interfere with the Evaluation Period, the License Key check, or any Activation mechanism;
+
+(g) use the Software to develop a competing product;
+
+(h) use the Software in any manner that could damage, overburden, or impair any server, network, or system operated by the Licensor or any third party;
+
+(i) use the Software for any unlawful purpose or in violation of any applicable law or regulation.
+
+---
+
+## 6. INTELLECTUAL PROPERTY
+
+6.1. **Ownership.** The Software and all copies thereof are proprietary to the Licensor and title thereto remains with the Licensor. All applicable rights to patents, copyrights, trademarks, trade secrets, and other intellectual property rights in the Software are and shall remain with the Licensor.
+
+6.2. **Third-Party Components.** The Software may include third-party components licensed under their own terms. Those terms govern those components and are unaffected by this Agreement.
+
+6.3. **Feedback.** If you provide the Licensor with any suggestions, ideas, or feedback regarding the Software ("Feedback"), you hereby grant the Licensor a perpetual, irrevocable, worldwide, royalty-free license to use, modify, and incorporate such Feedback without any obligation to you.
+
+---
+
+## 7. DATA PROTECTION AND PRIVACY
+
+7.1. **Data Controller.** The Licensor is the data controller for personal data processed in connection with the licensing of the Software.
+
+7.2. **GDPR Compliance.** Where applicable, the Licensor processes personal data in accordance with Regulation (EU) 2016/679 (General Data Protection Regulation, "GDPR") and the German Federal Data Protection Act (Bundesdatenschutzgesetz, "BDSG"). You have the right to access, rectify, erase, restrict processing, and port your personal data, as well as the right to object to processing and to lodge a complaint with a supervisory authority.
+
+7.3. **Local Processing.** The Software is designed to operate on your Device. Content you create or open with the Software is stored on your Device and is not transmitted to the Licensor unless a specific feature requires it and that is disclosed to you.
+
+7.4. **License Verification.** Activation and the periodic re-check transmit your License Key, the email address it was issued to, and a one-way hash identifying the Device. No raw hardware identifiers are transmitted or stored, and nothing about your use of the Software is transmitted. This data is processed on the basis of Article 6(1)(b) GDPR (performance of a contract) and retained for as long as the License is active.
+
+7.5. **Third-Party Services.** Where the Software offers optional integrations with third-party services, and you choose to configure and use one, your data is transmitted to that provider under that provider's terms and any charges levied by that provider are your responsibility. The Licensor does not control, endorse, or assume liability for any third-party service.
+
+---
+
+## 8. UPDATES AND MODIFICATIONS
+
+8.1. **Updates.** The Licensor may, at its sole discretion, provide updates, patches, or new versions of the Software.
+
+8.2. **Changes to Terms.** The Licensor reserves the right to modify this Agreement for future versions of the Software. Material changes will be communicated to you through the Software or via email. The terms you accepted continue to govern the version you licensed.
+
+8.3. **Feature Changes.** The Licensor reserves the right to add, modify, or remove features of the Software in future versions.
+
+---
+
+## 9. DISCLAIMER OF WARRANTIES
+
+9.1. **As Is.** EXCEPT AS EXPRESSLY PROVIDED IN THIS AGREEMENT AND TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.
+
+9.2. **No Guarantee.** The Licensor does not warrant that the Software will be uninterrupted, error-free, virus-free, secure, or that it will meet your specific requirements.
+
+9.3. **Statutory Rights.** Nothing in this Section limits any warranty rights you have as a consumer under mandatory applicable law.
+
+---
+
+## 10. LIMITATION OF LIABILITY
+
+10.1. **Exclusion.** TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, OR BUSINESS OPPORTUNITY.
+
+10.2. **Cap.** TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE AMOUNT YOU ACTUALLY PAID FOR THE LICENSE.
+
+10.3. **Mandatory Liability.** Nothing in this Agreement shall limit or exclude the Licensor's liability for:
+
+(a) death or personal injury caused by negligence;
+
+(b) intent or gross negligence;
+
+(c) fraudulent misrepresentation;
+
+(d) any liability that cannot be limited or excluded under mandatory applicable law, including liability under the German Product Liability Act (Produkthaftungsgesetz).
+
+---
+
+## 11. TERM AND TERMINATION
+
+11.1. **Term.** This Agreement takes effect when you first install or use the Software and continues until terminated.
+
+11.2. **Termination by You.** You may terminate this Agreement at any time by ceasing all use of the Software and removing it from all Devices.
+
+11.3. **Termination by the Licensor.** The Licensor may terminate this Agreement immediately upon written notice if you breach any term of this Agreement.
+
+11.4. **Effect of Termination.** Upon termination you must cease all use of the Software and remove it from all Devices. Sections 6, 9, 10 and 13 survive termination.
+
+---
+
+## 12. RIGHT OF WITHDRAWAL (EU CONSUMERS)
+
+12.1. **Right of Withdrawal.** If you are a consumer within the European Union or the European Economic Area and you purchased the License online or through distance selling, you have the right to withdraw from this Agreement within fourteen (14) days of purchase without giving any reason, in accordance with Directive 2011/83/EU and its national implementations.
+
+12.2. **When the right expires early.** The Software is digital content that is not supplied on a tangible medium. Under Article 16(m) of Directive 2011/83/EU, as implemented in section 356(5) of the German Civil Code, the right of withdrawal expires early only where all of the following have happened: before paying, you expressly requested that performance begin before the withdrawal period expired; you confirmed that you knew this would end your right of withdrawal; and the Licensor provided confirmation of the contract on a durable medium.
+
+12.3. **How that consent is taken.** The request and the acknowledgement described in Section 12.2 are given by ticking a checkbox on the purchase page. That box is never pre-ticked, and the payment button does not work until you tick it yourself. **Performance begins when your License Key is sent to your email address**, and the email carrying the Key is the confirmation on a durable medium. Until the Key is sent, your right of withdrawal is unaffected.
+
+12.4. **If you would rather keep the right.** You do not have to give that consent. Write to info@bitgrund.de instead and the Key will be issued only after the fourteen days have run out. You never need to buy in order to evaluate the Software: the Evaluation Period runs for seven days with no restrictions.
+
+12.5. **Exercise of Withdrawal.** To exercise your right of withdrawal, you must inform the Licensor (via email to info@bitgrund.de, or by mail to the address stated in Section 1) of your decision to withdraw by means of a clear statement. You owe no compensation for the value of digital content. Following an effective withdrawal you may no longer use the Software, and a License Key already issued will be revoked.
+
+---
+
+## 13. GOVERNING LAW AND JURISDICTION
+
+13.1. **Governing Law.** This Agreement shall be governed by and construed in accordance with the laws of the Federal Republic of Germany, excluding the UN Convention on Contracts for the International Sale of Goods (CISG).
+
+13.2. **Consumer Protection.** If you are a consumer, this choice of law does not deprive you of the protection afforded by the mandatory provisions of the law of your country of habitual residence.
+
+13.3. **Jurisdiction.** To the extent permitted by law, the courts at the Licensor's place of business shall have exclusive jurisdiction over any dispute arising out of or in connection with this Agreement.
+
+---
+
+## 14. GENERAL PROVISIONS
+
+14.1. **Entire Agreement.** This Agreement constitutes the entire agreement between the parties with respect to the Software and supersedes all prior agreements and understandings.
+
+14.2. **Severability.** If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+14.3. **No Waiver.** Failure by the Licensor to enforce any provision shall not constitute a waiver of that provision.
+
+14.4. **Assignment.** You may not assign this Agreement without the Licensor's prior written consent. The Licensor may assign this Agreement in connection with a merger, acquisition, or sale of assets.
+
+14.5. **Language.** This Agreement is drawn up in English. Any translation is provided for convenience only; in case of conflict, the English version prevails.
+
+---
+
+*Bookmark View SE is proprietary software. Copyright © 2026 Dennis Michael Heine. All rights reserved.*

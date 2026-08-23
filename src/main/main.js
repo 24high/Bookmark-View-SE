@@ -1,17 +1,6 @@
 /*
- * Copyright 2026 Dennis Michael Heine
- *
- * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
- * You may obtain a copy of the License at
- *
- *     http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an "AS IS" BASIS,
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- * See the License for the specific language governing permissions and
- * limitations under the License.
+ * Copyright 2026 Dennis Michael Heine. All rights reserved.
+ * Proprietary software. See LICENSE.md for the End User License Agreement.
  */
 
 const path = require('node:path');
@@ -20,8 +9,11 @@ const { app, BrowserWindow, Menu, clipboard, dialog, ipcMain, shell, nativeTheme
 const { detectChromiumBrowser, parseChromiumBookmarks, deleteChromiumBookmarkByUrl, getChromiumFolderTree, createChromiumFolder, renameChromiumFolder, deleteChromiumFolder, moveChromiumBookmarkToFolder } = require('./bookmarks/chrome');
 const { detectFirefoxBrowser, parseFirefoxBookmarks, deleteFirefoxBookmarkByUrl, getFirefoxFolderTree, createFirefoxFolder, renameFirefoxFolder, deleteFirefoxFolder, moveFirefoxBookmarkToFolder } = require('./bookmarks/firefox');
 const { MetadataService, getDomain, normalizeUrl } = require('./metadata');
+const { handleLicensingFlags, licensingGate } = require('./licensing/gate');
 
 let store = null;
+
+let trialHint = null;
 
 let mainWindow = null;
 let metadataService = null;
@@ -62,6 +54,13 @@ function createWindow() {
   mainWindow.on('ready-to-show', () => {
     mainWindow.show();
   });
+
+  if (trialHint) {
+    mainWindow.on('page-title-updated', (event) => {
+      event.preventDefault();
+      mainWindow.setTitle(`${mainWindow.webContents.getTitle()} \u2014 ${trialHint}`);
+    });
+  }
 
   mainWindow.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   mainWindow.webContents.on('will-navigate', (event) => {
@@ -546,6 +545,20 @@ function registerIpc() {
 }
 
 app.whenReady().then(async () => {
+  // Licensing first: before the store, the metadata service or any window.
+  const licensing = await handleLicensingFlags(process.argv.slice(app.isPackaged ? 1 : 2));
+  if (licensing.code !== null) {
+    app.exit(licensing.code);
+    return;
+  }
+
+  const entitlement = await licensingGate();
+  if (!entitlement.mayRun) {
+    app.exit(1);
+    return;
+  }
+  trialHint = entitlement.hint;
+
   await initializeStore();
   metadataService = new MetadataService({ userDataPath: app.getPath('userData') });
   registerIpc();
