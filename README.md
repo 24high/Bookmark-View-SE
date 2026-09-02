@@ -87,7 +87,7 @@ registration, no account, no network connection needed. While the trial runs,
 the remaining days are shown in the window title. When it ends, the app asks
 for a licence key and will not start without one.
 
-- **Buy a licence:** <https://decipher2k.com/Tools/informations/bookmark-view-se/>
+- **Buy a licence:** <https://bitgrund.de/tools/bookmark-view-se.html>
 - A key is issued to one email address and covers up to three machines.
   Activate with the same address you bought it with — the key alone is not
   enough.
